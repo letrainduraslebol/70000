@@ -22,6 +22,10 @@
     .acces li{display:flex;min-width:0}
     .carte{display:flex;flex-direction:column;align-items:stretch;width:100%;border:1px solid #d9dfe5;border-top:4px solid var(--document-jaune);background:#fff;padding:18px;gap:12px}
     .carte h3{margin:0;font-size:16px;line-height:1.4;font-weight:700}
+    .carte h3.capsule{display:inline-block;max-width:100%;padding:4px 12px;border-radius:999px;overflow-wrap:anywhere;color:#ffffff;background:#002b59}
+    .carte h3.capsule-visiteur{background:#007700}
+    .carte h3.capsule-restreint{background:#550c80}
+    .carte h3.capsule-administrateur{color:#ffce3e}
     .carte p{line-height:1.65}
     .carte .description{flex:1}
     .icone{width:26px;height:26px;display:block;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -60,25 +64,25 @@
       <h2 id="titre-acces">Vous êtes...</h2>
       <ul class="acces">
         <li><article class="carte">
-          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><h3>ACCÈS PUBLIC</h3></div>
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><h3 class="capsule capsule-visiteur">Un visiteur</h3></div>
           <p class="description">Consulter les ressources sur la gestion des contacts.</p>
           <button type="button" aria-expanded="false" aria-controls="etat-public">ACCÉDER AUX RESSOURCES <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
           <p class="etat" id="etat-public" hidden>Les ressources publiques sont en cours de préparation.</p>
         </article></li>
         <li><article class="carte">
-          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></svg><h3>ACCÈS RESTREINT</h3></div>
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></svg><h3 class="capsule capsule-restreint">Un restreint</h3></div>
           <p class="description">Usagers, voyageurs et bénévoles en mission : accès à la gestion des contacts de leurs services ferroviaires autorisés.</p>
           <button type="button" aria-expanded="false" aria-controls="etat-restreint">ACCÉDER À L’ESPACE RESTREINT <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
           <p class="etat" id="etat-restreint" hidden>L’accès restreint et son authentification ne sont pas encore disponibles.</p>
         </article></li>
         <li><article class="carte">
-          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16a3 3 0 0 1 6 0m3-6h4m-4 4h4"/></svg><h3>ACCÈS ÉQUIPAGE</h3></div>
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16a3 3 0 0 1 6 0m3-6h4m-4 4h4"/></svg><h3 class="capsule">Un équipier</h3></div>
           <p class="description">Accès réservé aux équipiers.</p>
           <button type="button" aria-expanded="false" aria-controls="etat-equipage">ACCÉDER À L’ESPACE ÉQUIPAGE <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
           <p class="etat" id="etat-equipage" hidden>L’espace équipage et son authentification ne sont pas encore disponibles.</p>
         </article></li>
         <li><article class="carte">
-          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><h3>ACCÈS ADMINISTRATEURS</h3></div>
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><h3 class="capsule capsule-administrateur">Un administrateur</h3></div>
           <p class="description">Accès réservé aux administrateurs.</p>
           <button type="button" aria-expanded="false" aria-controls="etat-admin">ACCÉDER À L’ADMINISTRATION <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
           <p class="etat" id="etat-admin" hidden>L’espace administrateurs et son authentification ne sont pas encore disponibles.</p>
