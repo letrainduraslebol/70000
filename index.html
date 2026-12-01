@@ -1,1 +1,102 @@
-
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>70000 – Gestion des contacts | LE TRAIN DU RAS-LE-BOL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--document-largeur:1000px;--document-bleu:#002b59;--document-jaune:#ffce3e;--document-rouge:#ff3131}
+    *,*::before,*::after{box-sizing:border-box}
+    html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    body{margin:0;padding:0;font:13px/1.6 Poppins,Arial,sans-serif;color:var(--document-bleu);background:#fff}
+    p{margin:0}
+    main>header{display:block;width:100%;min-width:0;margin:0 0 22px;padding:0 0 12px;border-bottom:4px solid var(--document-jaune)}
+    .reference{display:block;margin:0;font-size:12px;line-height:18px;font-weight:600;letter-spacing:.045em}
+    main>header>h1{margin:0;padding:0;font-size:clamp(20px,3vw,26.4px);line-height:1.2;font-weight:700;overflow-wrap:anywhere}
+    .presentation{font-size:13px;line-height:1.65;font-weight:400}
+    h2{font-size:19px;line-height:1.4;margin:0 0 14px;font-weight:700}
+    .acces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+    .acces li{display:flex;min-width:0}
+    .carte{display:flex;flex-direction:column;align-items:stretch;width:100%;border:1px solid #d9dfe5;border-top:4px solid var(--document-jaune);background:#fff;padding:18px;gap:12px}
+    .carte h3{margin:0;font-size:16px;line-height:1.4;font-weight:700}
+    .carte p{line-height:1.65}
+    .carte .description{flex:1}
+    .icone{width:26px;height:26px;display:block;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .entete-carte{display:flex;align-items:center;gap:10px}
+    .carte button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;margin-top:4px;border:1px solid var(--document-bleu);background:var(--document-bleu);color:var(--document-jaune);font:600 12px/1.5 Poppins,Arial,sans-serif;text-align:left;padding:10px 12px;cursor:pointer}
+    .carte button:hover{background:#16456f}
+    .carte button:focus-visible{outline:2px solid var(--document-bleu);outline-offset:3px}
+    .carte button svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+    .note{font-size:12px;color:#546579;margin:16px 0 0}
+    .etat{margin:0;padding:9px 10px;background:#f4f6f8;border-left:3px solid var(--document-jaune);font-size:12px}
+    [hidden]{display:none!important}
+    @media screen{
+      html{overflow-y:scroll;scrollbar-gutter:stable both-edges}
+      body>main{display:block;width:calc(100% - 32px);max-width:var(--document-largeur);min-width:0;margin:36px auto 44px;padding:0}
+      main>header{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;row-gap:8px;align-items:start}
+    }
+    @media screen and (max-width:700px){
+      body>main{width:calc(100% - 24px);margin:22px auto 30px}
+      main>header{margin-bottom:18px;padding-bottom:10px}
+      main>header>h1{font-size:clamp(18px,4.2vw,22px);line-height:1.3}
+      .acces{grid-template-columns:minmax(0,1fr);gap:12px}
+      .carte{padding:14px}
+    }
+    @media screen and (max-width:360px){body>main{width:calc(100% - 16px);margin-top:18px}}
+    @media print{@page{size:A4;margin:1cm}body>main{width:19cm;max-width:100%;margin:0;padding:0}.carte{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="reference">70000 | LE TRAIN DU RAS-LE-BOL</p>
+      <h1>GESTION DES CONTACTS</h1>
+      <p class="presentation">Site de gestion des contacts du TRAIN DU RAS-LE-BOL.</p>
+    </header>
+    <section aria-labelledby="titre-acces">
+      <h2 id="titre-acces">Vous êtes...</h2>
+      <ul class="acces">
+        <li><article class="carte">
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><h3>ACCÈS PUBLIC</h3></div>
+          <p class="description">Consulter les ressources sur la gestion des contacts.</p>
+          <button type="button" aria-expanded="false" aria-controls="etat-public">ACCÉDER AUX RESSOURCES <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <p class="etat" id="etat-public" hidden>Les ressources publiques sont en cours de préparation.</p>
+        </article></li>
+        <li><article class="carte">
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></svg><h3>ACCÈS RESTREINT</h3></div>
+          <p class="description">Usagers, voyageurs et bénévoles en mission : accès à la gestion des contacts de leurs services ferroviaires autorisés.</p>
+          <button type="button" aria-expanded="false" aria-controls="etat-restreint">ACCÉDER À L’ESPACE RESTREINT <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <p class="etat" id="etat-restreint" hidden>L’accès restreint et son authentification ne sont pas encore disponibles.</p>
+        </article></li>
+        <li><article class="carte">
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16a3 3 0 0 1 6 0m3-6h4m-4 4h4"/></svg><h3>ACCÈS ÉQUIPAGE</h3></div>
+          <p class="description">Accès réservé aux équipiers.</p>
+          <button type="button" aria-expanded="false" aria-controls="etat-equipage">ACCÉDER À L’ESPACE ÉQUIPAGE <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <p class="etat" id="etat-equipage" hidden>L’espace équipage et son authentification ne sont pas encore disponibles.</p>
+        </article></li>
+        <li><article class="carte">
+          <div class="entete-carte"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6z"/><path d="m8 12 3 3 5-6"/></svg><h3>ACCÈS ADMINISTRATEURS</h3></div>
+          <p class="description">Accès réservé aux administrateurs.</p>
+          <button type="button" aria-expanded="false" aria-controls="etat-admin">ACCÉDER À L’ADMINISTRATION <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <p class="etat" id="etat-admin" hidden>L’espace administrateurs et son authentification ne sont pas encore disponibles.</p>
+        </article></li>
+      </ul>
+      <p class="note">Les différents espaces sont en cours de préparation.</p>
+      <noscript><p class="note">Les accès ne sont pas encore ouverts.</p></noscript>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll('.carte button').forEach(function(bouton){
+      bouton.addEventListener('click',function(){
+        const etat=document.getElementById(bouton.getAttribute('aria-controls'));
+        const ouvert=bouton.getAttribute('aria-expanded')==='true';
+        bouton.setAttribute('aria-expanded',String(!ouvert));
+        etat.hidden=ouvert;
+      });
+    });
+  </script>
+</body>
+</html>
