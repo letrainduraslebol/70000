@@ -19,6 +19,10 @@
     .presentation{font-size:13px;line-height:1.65;font-weight:400}
     h2{font-size:19px;line-height:1.4;margin:0 0 14px;font-weight:700}
     .acces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+    @media screen and (min-width:701px){
+      .acces{position:relative}
+      .acces::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;transform:translateX(-50%);background:var(--document-bleu);pointer-events:none}
+    }
     .acces li{display:flex;min-width:0}
     .carte{display:flex;flex-direction:column;align-items:stretch;width:100%;border:1px solid #d9dfe5;border-top:4px solid var(--document-jaune);background:#fff;padding:18px;gap:12px}
     .carte-visiteur{border-color:#007700}
