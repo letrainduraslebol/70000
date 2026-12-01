@@ -21,7 +21,7 @@
     .acces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
     @media screen and (min-width:701px){
       .acces{position:relative}
-      .acces::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;transform:translateX(-50%);background:var(--document-bleu);pointer-events:none}
+      .acces::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:4px;transform:translateX(-50%);background:#ffce3e;pointer-events:none}
     }
     .acces li{display:flex;min-width:0}
     .carte{display:flex;flex-direction:column;align-items:stretch;width:100%;border:1px solid #d9dfe5;border-top:4px solid var(--document-jaune);background:#fff;padding:18px;gap:12px}
@@ -43,6 +43,8 @@
     .carte button svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
     .note{font-size:12px;color:#546579;margin:16px 0 0}
     .etat{margin:0;padding:9px 10px;background:#f4f6f8;border-left:3px solid var(--document-jaune);font-size:12px}
+    .protection-donnees{margin:24px 0 0;color:#002b59;font-size:13px;line-height:1.65}
+    .protection-donnees p+p{margin-top:12px}
     [hidden]{display:none!important}
     @media screen{
       html{overflow-y:scroll;scrollbar-gutter:stable both-edges}
@@ -97,6 +99,17 @@
       </ul>
       <p class="note">Les différents espaces sont en cours de préparation.</p>
       <noscript><p class="note">Les accès ne sont pas encore ouverts.</p></noscript>
+    </section>
+    <section class="protection-donnees" aria-label="Protection des données à caractère personnel">
+      <p>Conformément à la législation en vigueur en matière de protection des données à caractère personnel, la gestion des contacts de la communauté en ligne et des membres de nos groupes WhatsApp repose sur les principes de minimisation des données, de confidentialité et de respect de la vie privée.</p>
+      <p>En l’absence de convention spécifique dûment signée par la structure et le bénéficiaire d’actions de soutien, d’accompagnement ou de prise en charge, seules les informations strictement nécessaires à l’identification du contact, à sa mise en relation et à la gestion des échanges peuvent être renseignées et conservées.</p>
+      <p>En tout état de cause, à l’exception des noms de famille figurant dans une adresse électronique ou un nom d’utilisateur (username), ceux-ci ne font l’objet d’aucun enregistrement distinct dans la base de gestion des contacts, y compris lorsqu’une convention a été conclue.</p>
+      <p>Les informations renseignées se limitent aux références de contact ainsi qu’aux mentions usuelles, neutres, factuelles et présentant une utilité effective au regard des finalités d’administration, de gestion et de modération.</p>
+      <p>Toute information relative à la vie privée, personnelle, familiale ou intime des personnes est exclue de la base de gestion des contacts.</p>
+      <p>Lorsque leur collecte est nécessaire et légalement justifiée, de telles informations figurent exclusivement dans les conventions individuelles, dans les limites du cadre et des finalités prévus par celles-ci.</p>
+      <p>Les conventions font l’objet d’une gestion distincte et ne sont en aucun cas stockées dans la base de gestion des contacts.</p>
+      <p>Sont également exclues de cette base les appréciations subjectives, les données sensibles ainsi que tout renseignement dépourvu de nécessité au regard des finalités d’administration, de gestion et de modération de la communauté.</p>
+      <p>La collecte, l’enregistrement, la conservation et l’utilisation des informations doivent, en toutes circonstances, demeurer proportionnés, justifiés et strictement limités aux besoins réels de gestion.</p>
     </section>
   </main>
   <script>
